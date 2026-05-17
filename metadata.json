@@ -1,0 +1,8 @@
+{
+  "name": "ProspectPilot",
+  "description": "Hyper-personalized cold outreach engine for agencies. Scrapes local US leads, audits websites via AI, and drafts tailored emails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
